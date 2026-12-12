@@ -72,7 +72,6 @@ end
 
 group :development do
   gem 'rubocop', '1.71.2', require: false
-  gem 'unicorn', '6.1.0'
 end
 
 group :production do
@@ -93,3 +92,5 @@ gem 'payjp'
 gem 'gon'
 
 gem "aws-sdk-s3", require: false
+
+gem 'unicorn', '6.1.0'
