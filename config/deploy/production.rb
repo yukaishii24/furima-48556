@@ -1,0 +1,1 @@
+server '13.158.114.78', user: 'ec2-user', roles: %w{app db web}
