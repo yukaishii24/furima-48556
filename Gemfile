@@ -99,3 +99,5 @@ gem 'gon'
 gem "aws-sdk-s3", require: false
 
 gem 'unicorn', '6.1.0'
+
+gem 'nokogiri', force_ruby_platform: true
